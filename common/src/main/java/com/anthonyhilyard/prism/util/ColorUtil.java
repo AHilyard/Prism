@@ -13,10 +13,10 @@ public class ColorUtil
 
 	public static int combineARGB(int a, int r, int g, int b)
 	{
-		a = Mth.clamp(a, 0, 255);
-		r = Mth.clamp(r, 0, 255);
-		g = Mth.clamp(g, 0, 255);
-		b = Mth.clamp(b, 0, 255);
+		a = Math.clamp(a, 0, 255);
+		r = Math.clamp(r, 0, 255);
+		g = Math.clamp(g, 0, 255);
+		b = Math.clamp(b, 0, 255);
 		return (a << 24) | (r << 16) | (g << 8) | (b << 0);
 	}
 
@@ -43,10 +43,10 @@ public class ColorUtil
 	public static int AHSVtoARGB(float alpha, float hue, float saturation, float value)
 	{
 		// Ensure all arguments are in the valid range.
-		alpha = Mth.clamp(alpha, 0.0f, 1.0f);
-		hue =  Mth.clamp(hue, 0.0f, 1.0f);
-		saturation = Mth.clamp(saturation, 0.0f, 1.0f);
-		value = Mth.clamp(value, 0.0f, 1.0f);
+		alpha = Math.clamp(alpha, 0.0f, 1.0f);
+		hue =  Math.clamp(hue, 0.0f, 1.0f);
+		saturation = Math.clamp(saturation, 0.0f, 1.0f);
+		value = Math.clamp(value, 0.0f, 1.0f);
 
 		int r = 0, g = 0, b = 0;
 		if (saturation == 0)
@@ -116,10 +116,10 @@ public class ColorUtil
 
 	public static float[] ARGBtoAHSV(int a, int r, int g, int b)
 	{
-		a = Mth.clamp(a, 0, 255);
-		r = Mth.clamp(r, 0, 255);
-		g = Mth.clamp(g, 0, 255);
-		b = Mth.clamp(b, 0, 255);
+		a = Math.clamp(a, 0, 255);
+		r = Math.clamp(r, 0, 255);
+		g = Math.clamp(g, 0, 255);
+		b = Math.clamp(b, 0, 255);
 
 		float hue, saturation, value;
 		int cmax = NumberUtils.max(r, g, b);
