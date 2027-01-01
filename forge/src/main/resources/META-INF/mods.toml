@@ -15,14 +15,14 @@ description='''A library all about color! Provides lots of color-related functio
 [[modDependency]]
 	modId="forge"
 	mandatory=true
-	versionRange="[66,)"
+	versionRange="[67,)"
 	ordering="NONE"
 	side="BOTH"
 
 [[modDependency]]
 	modId="minecraft"
 	mandatory=true
-	versionRange="[26.3,)"
+	versionRange="[26.4,)"
 	ordering="NONE"
 	side="BOTH"
 
